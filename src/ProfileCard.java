@@ -10,7 +10,7 @@ public class ProfileCard {
 
         // Printing the profile card with a visible border
         System.out.println("==========================================");
-        System.out.println("             STUDENT PROFILE            ");
+        System.out.println("             STUDENT PROFILE              ");
         System.out.println("==========================================");
         System.out.println(" Name           : " + name);
         System.out.println(" Student ID     : " + studentID);
